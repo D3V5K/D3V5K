@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title">
+  <title id="title">Layered architecture: request, route, middleware, controller, service, repository, model or database; response travels back.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e2c"/><stop offset="1" stop-color="#081320"/></linearGradient>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#63dcd6"/></marker>
+    <marker id="back" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#7097b4"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="268" rx="17" fill="url(#bg)" stroke="#2c4556" stroke-width="2"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="29" y="42" font-size="18" font-weight="700" fill="#eef4f7">How I structure a request</text>
+    <text x="1170" y="41" font-size="13" text-anchor="end" fill="#8fa9ba" letter-spacing="1.6">LAYERED API ARCHITECTURE</text>
+    <g fill="none" stroke="#63dcd6" stroke-width="1.7" marker-end="url(#arrow)">
+      <path d="M153 124H178"/><path d="M319 124H344"/><path d="M485 124H510"/><path d="M651 124H676"/><path d="M817 124H842"/><path d="M983 124H1008"/>
+    </g>
+    <g text-anchor="middle">
+      <g><rect x="26" y="83" width="126" height="83" rx="11" fill="#132838" stroke="#365b70"/><text x="89" y="111" font-size="12" fill="#95b7ca">HTTP</text><text x="89" y="140" font-size="18" font-weight="700" fill="#e8f2f5">Client</text></g>
+      <g><rect x="179" y="83" width="139" height="83" rx="11" fill="#112937" stroke="#386a77"/><text x="248.5" y="111" font-size="12" fill="#7fd7d7">ENTRY POINT</text><text x="248.5" y="140" font-size="18" font-weight="700" fill="#e8f2f5">Route</text></g>
+      <g><rect x="345" y="83" width="139" height="83" rx="11" fill="#112937" stroke="#386a77"/><text x="414.5" y="111" font-size="12" fill="#7fd7d7">AUTH / VALIDATE</text><text x="414.5" y="140" font-size="17" font-weight="700" fill="#e8f2f5">Middleware</text></g>
+      <g><rect x="511" y="83" width="139" height="83" rx="11" fill="#112937" stroke="#386a77"/><text x="580.5" y="111" font-size="12" fill="#7fd7d7">HTTP HANDLER</text><text x="580.5" y="140" font-size="17" font-weight="700" fill="#e8f2f5">Controller</text></g>
+      <g><rect x="677" y="83" width="139" height="83" rx="11" fill="#14333b" stroke="#64dcd2" stroke-width="1.6"/><text x="746.5" y="111" font-size="12" fill="#7ee7df">BUSINESS LOGIC</text><text x="746.5" y="140" font-size="18" font-weight="700" fill="#e8f2f5">Service</text></g>
+      <g><rect x="843" y="83" width="139" height="83" rx="11" fill="#112937" stroke="#386a77"/><text x="912.5" y="111" font-size="12" fill="#7fd7d7">DATA ACCESS</text><text x="912.5" y="140" font-size="17" font-weight="700" fill="#e8f2f5">Repository</text></g>
+      <g><rect x="1009" y="83" width="165" height="83" rx="11" fill="#132838" stroke="#365b70"/><text x="1091.5" y="111" font-size="12" fill="#95b7ca">PERSISTENCE</text><text x="1091.5" y="140" font-size="17" font-weight="700" fill="#e8f2f5">Model / DB</text></g>
+    </g>
+    <path d="M1091 168v29H89v-27" fill="none" stroke="#7097b4" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#back)"/>
+    <rect x="501" y="187" width="198" height="21" rx="5" fill="#101c29"/>
+    <text x="600" y="202" text-anchor="middle" fill="#a7bed0" font-size="13">RESPONSE FLOW</text>
+    <text x="600" y="243" text-anchor="middle" font-size="14" fill="#91afbc">Clear responsibilities · Centralized error handling · Maintainable business logic</text>
+  </g>
+</svg>

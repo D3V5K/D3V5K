@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Oussama Nyqech — Backend Engineering Journey</title>
+  <desc id="desc">Dark navy developer identity banner with a turquoise monogram and connected engineering nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d2c"/><stop offset=".58" stop-color="#0a1320"/><stop offset="1" stop-color="#07111e"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#1b697a" stop-opacity=".46"/><stop offset="1" stop-color="#092332" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7196b1" stroke-opacity=".10" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="388" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="390" fill="url(#bg)"/>
+    <rect x="710" y="0" width="490" height="390" fill="url(#grid)"/>
+    <ellipse cx="940" cy="193" rx="320" ry="240" fill="url(#glow)"/>
+    <path d="M0 61H1200M0 333H1200" stroke="#26394a"/>
+    <path d="M744 83V309" stroke="#294657" stroke-dasharray="3 7"/>
+    <g fill="none" stroke="#315c70" stroke-width="1.3">
+      <circle cx="969" cy="195" r="129" stroke-dasharray="3 9"/>
+      <circle cx="969" cy="195" r="103"/>
+      <circle cx="969" cy="195" r="82" stroke="#356c77" stroke-dasharray="3 7"/>
+      <path d="M969 92V62M969 298V333M840 195H785M1098 195H1161M896 122L845 84M1042 268L1096 307M896 268L848 307M1042 122L1097 83"/>
+      <path d="M785 195h-22v-40h-19M1161 195h20v-46h19M1097 83h53v-22M848 307h-44v26" stroke-opacity=".6"/>
+      <path d="M969 66A129 129 0 0 1 1098 195" stroke="#5eead4" stroke-width="3"/>
+      <path d="M969 324A129 129 0 0 1 840 195" stroke="#38bdf8" stroke-width="3"/>
+    </g>
+    <g font-family="Consolas, Liberation Mono, monospace" font-size="10" fill="#90a8ba" letter-spacing="1">
+      <text x="974" y="84">API</text><text x="1080" y="151">LOGIC</text><text x="975" y="314">DATA</text><text x="800" y="178">CLIENT</text>
+    </g>
+    <g fill="#65e2e3">
+      <circle cx="969" cy="66" r="4"/><circle cx="1098" cy="195" r="4"/><circle cx="969" cy="324" r="3.5"/><circle cx="840" cy="195" r="4"/>
+      <circle cx="845" cy="84" r="3"/><circle cx="1096" cy="307" r="3"/><circle cx="848" cy="307" r="3"/><circle cx="1097" cy="83" r="3"/>
+    </g>
+    <circle cx="969" cy="195" r="68" fill="#0a1e2d" stroke="url(#accent)" stroke-width="1.7"/>
+    <path d="M947 167h-16l-10 11v35l10 11h16l10-11v-35zM969 224v-57l31 57v-57" stroke="url(#accent)" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+    <path d="M943 245h52" stroke="#4a7b8a" stroke-width="1.2"/>
+    <g font-family="Consolas, Liberation Mono, monospace">
+      <circle cx="45" cy="31" r="5" fill="#5eead4"/>
+      <text x="59" y="35" fill="#91a8b7" font-size="12" letter-spacing="2">ENGINEERING LOG</text>
+      <text x="1155" y="35" text-anchor="end" fill="#91a8b7" font-size="12" letter-spacing="1.8">SALÉ / MOROCCO</text>
+      <text x="46" y="100" fill="#63e2e1" font-size="13" letter-spacing="3">HELLO, WORLD. I'M</text>
+      <text x="49" y="259" fill="#65e2e3" font-size="17" font-weight="bold" letter-spacing="1.4">BACKEND ENGINEERING JOURNEY</text>
+      <text x="49" y="292" fill="#b7c5d1" font-size="16">Understand deeply. Build reliably.</text>
+      <text x="46" y="357" fill="#6c879b" font-size="11" letter-spacing="1.2">LEARN  /  BUILD  /  ITERATE</text>
+      <text x="1155" y="357" text-anchor="end" font-size="11" fill="#8aacbd" letter-spacing="1.1">OUSSAMANYQECH</text>
+      <rect x="47" y="367" width="35" height="2" fill="#5eead4"/><rect x="86" y="367" width="13" height="2" fill="#385365"/>
+    </g>
+    <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-weight="800" fill="#eef4f7">
+      <text x="43" y="167" font-size="68" letter-spacing="-2.8">OUSSAMA</text>
+      <text x="43" y="232" font-size="68" letter-spacing="-2.8">NYQECH<tspan fill="#5eead4">.</tspan></text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="388" rx="22" fill="none" stroke="#294454" stroke-width="2"/>
+</svg>
